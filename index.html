@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Join Roblox Server</title>
+  <script>
+    window.onload = function() {
+      const params = new URLSearchParams(window.location.search);
+      const placeID = params.get('placeID');
+      const gameInstanceId = params.get('gameInstanceId');
+
+      if (placeID && gameInstanceId) {
+
+        window.location.href = `roblox://experiences/start?placeId=${placeID}&gameInstanceId=${gameInstanceId}`;
+      } else {
+        document.body.textContent = "Error: Missing placeID or gameInstanceId.";
+      }
+    };
+  </script>
+</head>
+<body></body>
+</html>
